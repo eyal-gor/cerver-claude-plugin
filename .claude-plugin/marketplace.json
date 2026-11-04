@@ -1,0 +1,15 @@
+{
+  "name": "cerver",
+  "owner": { "name": "Cerver", "url": "https://cerver.ai" },
+  "metadata": { "description": "Cerver plugins for Claude Code: an AI backend for your product, with cost and caps for each customer." },
+  "plugins": [
+    {
+      "name": "cerver",
+      "source": "./plugins/cerver",
+      "description": "Add an AI backend to the app you're building: a chat session per customer, replies with their cost, and spend caps per project.",
+      "version": "0.1.1",
+      "category": "development",
+      "homepage": "https://cerver.ai/quickstart"
+    }
+  ]
+}

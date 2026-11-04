@@ -1,0 +1,9 @@
+{
+  "name": "cerver",
+  "version": "0.1.1",
+  "description": "Add an AI backend to the app you're building: a chat session per customer, replies with their cost, and spend caps per project.",
+  "author": { "name": "Cerver", "url": "https://cerver.ai" },
+  "homepage": "https://cerver.ai/quickstart",
+  "license": "MIT",
+  "keywords": ["ai-backend", "llm", "cost", "chat", "mcp"]
+}
