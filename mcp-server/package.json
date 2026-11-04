@@ -1,0 +1,38 @@
+{
+  "name": "@cerver/mcp",
+  "version": "0.1.1",
+  "description": "Cerver MCP server — make Cerver the AI backend any agent can discover and call.",
+  "type": "module",
+  "bin": {
+    "cerver-mcp": "server.mjs"
+  },
+  "main": "./server.mjs",
+  "files": [
+    "server.mjs",
+    "README.md",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cerver",
+    "ai",
+    "llm",
+    "backend",
+    "agents"
+  ],
+  "homepage": "https://cerver.ai/quickstart",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyal-gor/p_75_cerver_ai.git",
+    "directory": "mcp/cerver"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.eyal-gor/cerver"
+}

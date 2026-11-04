@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eyal-gor/cerver",
+  "title": "Cerver",
+  "description": "AI backend for your app: a chat per customer, replies with their cost, spend caps per project.",
+  "websiteUrl": "https://cerver.ai/quickstart",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@cerver/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CERVER_KEY",
+          "description": "Your Cerver project key (ck_…), from cerver.ai/dashboard",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
