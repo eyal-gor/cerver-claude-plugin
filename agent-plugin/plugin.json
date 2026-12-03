@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "cerver",
+  "version": "1.0.0",
+  "description": "Let your bots work on your own computers. Cerver joins your Macs, Linux boxes and cloud sandboxes into one private pool; a bot picks a free computer, runs commands or hands a task to Claude Code or Codex on it, and can move the work to another computer mid-task.",
+  "author": { "name": "Cerver", "url": "https://cerver.ai" },
+  "homepage": "https://cerver.ai",
+  "repository": "https://github.com/eyal-gor/cerver-claude-plugin",
+  "license": "MIT",
+  "keywords": ["computers", "compute", "sandbox", "remote", "mcp", "claude-code", "codex"]
+}
