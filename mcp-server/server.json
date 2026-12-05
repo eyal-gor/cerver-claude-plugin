@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.eyal-gor/cerver",
   "title": "Cerver",
-  "description": "AI backend for your app: a chat per customer, replies with their cost, spend caps per project.",
-  "websiteUrl": "https://cerver.ai/quickstart",
-  "version": "0.1.1",
+  "description": "Computers for your AI: run work on your own Macs and Linux boxes, plus cloud ones when you need them",
+  "websiteUrl": "https://cerver.ai",
+  "version": "0.3.0",
   "packages": [
     {
       "registryType": "npm",
@@ -22,6 +22,12 @@
           "format": "string"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.cerver.ai/mcp"
     }
   ]
 }

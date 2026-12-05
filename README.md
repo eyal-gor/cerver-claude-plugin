@@ -1,34 +1,50 @@
-# Cerver for Claude Code
+# Cerver: computers for your AI
 
-Add an AI backend to the app you're building: a chat session for each of your
-customers, replies with their cost, and spend caps for each project.
+Your AI can talk. Cerver lets it work.
+
+Cerver turns your computers (the Mac mini under the desk, the Linux box, the
+laptop) into one pool, and adds cloud computers on demand when yours are busy or
+too small. Claude, ChatGPT, Cursor or any MCP client can then run commands on
+them, or hand a task to Claude Code or Codex on the subscription you already pay
+for.
+
+- **Your machines:** connect a Mac or Linux box with one command.
+- **More when you need it:** cloud computers on your own E2B or Vercel account,
+  turned off when the job is done. Your first ones are free.
+- **You decide what it may do:** look only or run work, which computers, for how long.
+
+## Claude Code
 
 ```
 /plugin marketplace add eyal-gor/cerver-claude-plugin
 /plugin install cerver@cerver
 ```
 
-Then get a project key at https://cerver.ai/dashboard and start Claude Code with
-`CERVER_KEY=ck_… claude`.
+Sign in with Cerver when asked. No key to paste.
 
-Includes the Cerver MCP server (`@cerver/mcp`: `open_chat`, `send_message`,
-`whoami`) and a skill that wires Cerver into your app's server code.
+## Any MCP client (claude.ai, ChatGPT, Cursor, …)
 
-## Use the MCP server on its own
+Add a remote MCP server with this address and sign in:
 
-Works with any MCP client (Claude Code, Cursor, Windsurf, …). Source is in
-[`mcp-server/`](mcp-server/), one file with no dependencies.
-
-```json
-{
-  "mcpServers": {
-    "cerver": {
-      "command": "npx",
-      "args": ["-y", "@cerver/mcp"],
-      "env": { "CERVER_KEY": "ck_your_project_key" }
-    }
-  }
-}
+```
+https://gateway.cerver.ai/mcp
 ```
 
-MIT licensed. Docs: https://cerver.ai/quickstart
+## Just the skill
+
+```
+npx skills add eyal-gor/cerver-claude-plugin
+```
+
+The `cerver-pool` skill tells an agent how to use the pool: check what is free,
+start a computer, run work or hand it to an agent, and stop when done.
+
+## What is in this repo
+
+| Folder | What |
+|---|---|
+| `plugins/cerver/` | Claude Code plugin: the remote MCP server + the `cerver-pool` skill |
+| `agent-plugin/` | The same for Agent Plugins hosts |
+| `mcp-server/` | `server.json` for the MCP Registry, and an older stdio server (`@cerver/mcp`) for the chat API |
+
+MIT licensed. Website: https://cerver.ai · Support: https://cerver.ai/support

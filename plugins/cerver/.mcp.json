@@ -1,9 +1,5 @@
 {
   "mcpServers": {
-    "cerver": {
-      "command": "npx",
-      "args": ["-y", "@cerver/mcp@0.1.1"],
-      "env": { "CERVER_KEY": "${CERVER_KEY}" }
-    }
+    "cerver": { "type": "http", "url": "https://gateway.cerver.ai/mcp" }
   }
 }

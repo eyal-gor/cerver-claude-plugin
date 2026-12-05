@@ -1,9 +1,19 @@
 {
   "name": "cerver",
-  "version": "0.1.1",
-  "description": "Add an AI backend to the app you're building: a chat session per customer, replies with their cost, and spend caps per project.",
-  "author": { "name": "Cerver", "url": "https://cerver.ai" },
-  "homepage": "https://cerver.ai/quickstart",
+  "version": "0.2.0",
+  "description": "Run work on your own computers from Claude: your Macs and Linux boxes as one pool, plus cloud computers when you need more.",
+  "author": {
+    "name": "Cerver",
+    "url": "https://cerver.ai"
+  },
+  "homepage": "https://cerver.ai",
   "license": "MIT",
-  "keywords": ["ai-backend", "llm", "cost", "chat", "mcp"]
+  "keywords": [
+    "compute",
+    "sandbox",
+    "remote",
+    "claude-code",
+    "codex",
+    "mcp"
+  ]
 }

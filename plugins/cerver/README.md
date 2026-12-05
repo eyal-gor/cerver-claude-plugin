@@ -1,17 +1,30 @@
-# Cerver for Claude Code
+# Cerver plugin for Claude Code
 
-Add an AI backend to the app you're building: a chat session for each of your
-customers, replies with their cost, and spend caps for each project.
+Your AI can talk. Cerver lets it work.
+
+Cerver turns your computers (the Mac mini under the desk, the Linux box, the
+laptop) into one pool, and adds cloud computers on demand when yours are busy or
+too small. Claude, ChatGPT, Cursor or any MCP client can then run commands on
+them, or hand a task to Claude Code or Codex on the subscription you already pay
+for.
+
+- **Your machines:** connect a Mac or Linux box with one command.
+- **More when you need it:** cloud computers on your own E2B or Vercel account,
+  turned off when the job is done. Your first ones are free.
+- **You decide what it may do:** look only or run work, which computers, for how long.
+
+## Claude Code
 
 ```
 /plugin marketplace add eyal-gor/cerver-claude-plugin
 /plugin install cerver@cerver
 ```
 
-Then get a project key at https://cerver.ai/dashboard and start Claude Code with
-`CERVER_KEY=ck_… claude`.
+Sign in with Cerver when asked. No key to paste.
 
-Includes the Cerver MCP server (`@cerver/mcp`: `open_chat`, `send_message`,
-`whoami`) and a skill that wires Cerver into your app's server code.
+## Any MCP client (claude.ai, ChatGPT, Cursor, …)
 
-MIT licensed. Docs: https://cerver.ai/quickstart
+Add a remote MCP server with this address and sign in:
+
+```
+https://gateway.cerver.ai/mcp
