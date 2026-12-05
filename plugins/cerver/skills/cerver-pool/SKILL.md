@@ -5,6 +5,18 @@ description: Use the person's Cerver compute pool, their own computers plus any 
 
 # Working on the person's computers through Cerver
 
+## Setup (once)
+
+These steps need Cerver's tools (`cerver_start`, `list_computers`, `run`, …). If you don't have them, ask the person to add Cerver as a remote MCP server and sign in when asked:
+
+```
+https://gateway.cerver.ai/mcp
+```
+
+Claude Code: `claude mcp add --transport http cerver https://gateway.cerver.ai/mcp`. Signing in creates a free account at cerver.ai; no key to paste. To add their own Mac or Linux machine, they run the one-line install shown at cerver.ai after signing in.
+
+## Steps
+
 1. Call `cerver_start` first. It says which computers this account can use and the next step.
 2. Not sure which computer fits? Call `find_computer` with what the work needs. `list_computers` shows the whole pool: online or not, free or busy.
 3. Two ways to do the work:
